@@ -7,13 +7,13 @@ package app;
 public class CalcCostDelivery extends CalcCostBase {
 
     // Вартість доставки
-    private final static double deliveryPrice = 7.0; ;
+    private final static double DELIVERYPRICE = 7.0;
 
     // Розрахунок вартості товару,
     // з урахуванням вартості доставки
     @Override
     public double calcCost(Product product) {
-        return super.calcCost(product) + deliveryPrice;
+        return super.calcCost(product) + DELIVERYPRICE;
     }
 }
 
